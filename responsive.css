@@ -1,0 +1,12 @@
+@media(max-width:1100px){
+ #burger{display:block}
+ .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0b1f45;padding:1rem 4%;max-height:80vh;overflow:auto}
+ .menu.open{display:flex}
+ .nav .actions{margin-left:auto}
+}
+@media(max-width:768px){
+ .split{grid-template-columns:1fr;gap:1.5rem}
+ section{padding:3rem 0}
+ .list li{grid-template-columns:1fr;gap:0}
+ .brand{font-size:.9rem}
+}
